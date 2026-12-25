@@ -17,3 +17,5 @@ npm run preview
 ```
 
 This is a separate project. It does not modify or deploy the existing Vercel portfolio.
+
+Cinematic portfolio deployment
