@@ -96,7 +96,7 @@ function Starfield() {
 function Header() {
   const [open,setOpen] = useState(false);
   const links = [['The story','#story'],['The journey','#journey'],['The work','#work'],['About me','#about']];
-  return <header className="topbar"><a className="brand" href="#top">P<span>.</span>BG</a><nav className={open?'nav open':'nav'}>{links.map(([label,href])=><a key={label} href={href} onClick={()=>setOpen(false)}>{label}</a>)}<a className="nav-contact" href="#contact" onClick={()=>setOpen(false)}>Let's connect <ArrowUpRight size={14}/></a></nav><button className="menu-btn" onClick={()=>setOpen(!open)} aria-label="Toggle navigation">{open?<X/>:<Menu/>}</button></header>;
+  return <header className="topbar"><a className="brand" href="#top" aria-label="Prajwal B G home">Prajwal B G</a><nav className={open?'nav open':'nav'}>{links.map(([label,href])=><a key={label} href={href} onClick={()=>setOpen(false)}>{label}</a>)}<a className="nav-contact" href="#contact" onClick={()=>setOpen(false)}>Let's connect <ArrowUpRight size={14}/></a></nav><button className="menu-btn" onClick={()=>setOpen(!open)} aria-label="Toggle navigation">{open?<X/>:<Menu/>}</button></header>;
 }
 
 function Chapter({number,children}) { return <div className="chapter-label"><span>{number}</span><i/>{children}</div>; }
